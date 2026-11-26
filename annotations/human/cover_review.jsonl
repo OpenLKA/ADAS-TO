@@ -1,0 +1,17 @@
+{"clip": "GENESIS_GV60_EV_1ST_GEN/driver_236/route_010/4", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:48:37+00:00"}
+{"clip": "HONDA_CIVIC/driver_166/route_002/7", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:48:45+00:00"}
+{"clip": "HONDA_CIVIC/driver_120/route_006/9", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:48:57+00:00"}
+{"clip": "HONDA_CIVIC/driver_120/route_006/9", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:49:33+00:00"}
+{"clip": "RIVIAN_R1_GEN1/driver_061/route_081/1", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:49:46+00:00"}
+{"clip": "CHEVROLET_TRAILBLAZER/driver_119/route_006/0", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:50:29+00:00"}
+{"clip": "ACURA_MDX_3G_MMR/driver_233/route_154/0", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:50:41+00:00"}
+{"clip": "CHEVROLET_SILVERADO/driver_144/route_031/11", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:50:56+00:00"}
+{"clip": "SUBARU_IMPREZA_2020/driver_230/route_001/1", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:51:36+00:00"}
+{"clip": "RIVIAN_R1_GEN1/driver_048/route_004/9", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:51:45+00:00"}
+{"clip": "HONDA_CIVIC_2022/driver_214/route_010/20", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:52:08+00:00"}
+{"clip": "HONDA_CIVIC_2022/driver_214/route_010/20", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:52:20+00:00"}
+{"clip": "VOLKSWAGEN_ID4_MK1/driver_320/route_007/2", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:54:24+00:00"}
+{"clip": "HYUNDAI_IONIQ_5/driver_272/route_002/3", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:55:32+00:00"}
+{"clip": "RIVIAN_R1_GEN1/driver_095/route_007/9", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-12T18:55:42+00:00"}
+{"clip": "ACURA_MDX_3G_MMR/driver_233/route_309/1", "task": "cover_review", "label": "wrong:turn", "labels": ["wrong:turn"], "predicted": "cover", "sub_type": null, "ts": "2026-05-13T02:44:06+00:00"}
+{"clip": "ACURA_MDX_3G_MMR/driver_233/route_309/1", "task": "cover_review", "label": "correct", "labels": ["correct"], "predicted": "cover", "sub_type": null, "ts": "2026-05-13T02:44:08+00:00"}
